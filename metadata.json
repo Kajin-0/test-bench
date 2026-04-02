@@ -1,0 +1,5 @@
+{
+  "name": "MCT Simulator",
+  "description": "An interactive MCT photodetector simulator featuring real-time noise analysis (1/f, GR, Johnson), I-V characteristics, and blackbody signal detection with chopper integration.",
+  "requestFramePermissions": []
+}
